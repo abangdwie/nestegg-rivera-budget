@@ -1,3 +1,7 @@
+[![make.fun · best-household-budget-site-20261126-1457](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/abangdwie/nestegg-rivera-budget/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/abangdwie/nestegg-rivera-budget/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+
 # NestEgg — Household Budget
 
 NestEgg is a household budget site for one fictional family, the Riveras,
@@ -50,4 +54,5 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 Built as an entry for the make.fun bounty "Make the best household budget
-site" (best-household-budget-site-20261126-1457).
+site" (best-household-budget-site-20261126-1457) — see the
+[bounty page](https://make.fun/bounty/best-household-budget-site-20261126-1457).
