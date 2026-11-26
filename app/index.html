@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget for the Rivera Family</title>
+<meta name="description" content="NestEgg keeps one household's money in one place: November income, spending by category, envelopes, bills, savings goals and reports.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/dashboard" aria-label="NestEgg home">
+      <span class="brand-mark" aria-hidden="true">◉</span>
+      <span class="brand-name">NestEgg</span>
+      <span class="brand-tag">household budget</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <div class="monthbox">
+      <label for="monthPick">Month</label>
+      <select id="monthPick">
+        <option value="2026-11" selected>November 2026</option>
+        <option value="2026-10">October 2026</option>
+        <option value="2026-09">September 2026</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite">
+  <section class="hero">
+    <p class="eyebrow">The Rivera household · November 2026</p>
+    <h1>Every dollar has a job before the month begins.</h1>
+    <p class="lede">NestEgg plans the month in envelopes, tracks each spend as it
+    happens, pays the bills on time and moves what is left into savings —
+    all on this one page, with no account and no sync.</p>
+    <p class="hero-figures">
+      <span><strong>$5,850</strong> income in</span>
+      <span><strong>$3,447</strong> spent so far</span>
+      <span><strong>$1,603</strong> still to plan</span>
+    </p>
+    <p class="hero-links">
+      <a class="btn primary" href="#/transactions">Add a transaction</a>
+      <a class="btn" href="#/budgets">Check the envelopes</a>
+      <a class="btn" href="#/reports">See November's report</a>
+    </p>
+  </section>
+  <noscript><p class="notice">NestEgg needs JavaScript to add, filter and save
+  your budget. The figures above are November's real plan for this household.</p></noscript>
+</main>
+
+<footer class="wrap footer">
+  <p><strong>NestEgg</strong> — a household budget site. Your figures stay in
+  this browser (localStorage); nothing is sent anywhere. Built for the
+  make.fun household-budget bounty.</p>
+  <p class="footer-links">
+    <a href="#/dashboard">Dashboard</a> · <a href="#/transactions">Transactions</a> ·
+    <a href="#/budgets">Budgets</a> · <a href="#/bills">Bills</a> ·
+    <a href="#/goals">Goals</a> · <a href="#/reports">Reports</a> ·
+    <a href="#/settings">Settings</a>
+  </p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
